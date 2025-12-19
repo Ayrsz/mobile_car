@@ -1,0 +1,17 @@
+gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 2002 s in the future
+gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 2002 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 2002 s in the future
+gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 2002 s in the future
+gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_csv_saver.cpp' has modification time 170 s in the future
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp:[m[K In member function ‘[01m[Kvoid YDLidarPublisher::[01;32m[KtimerCallback[m[K()[m[K’:
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp:94:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   94 |         [01;31m[K}[m[K
+      |         [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/lidar_teste.dir/build.make:76: CMakeFiles/lidar_teste.dir/src/lidar_teste.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/lidar_teste.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake: *** [Makefile:146: all] Error 2

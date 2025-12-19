@@ -1,0 +1,38 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found tf2: 0.36.14 (/opt/ros/jazzy/share/tf2/cmake)
+-- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Configuring done (3.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/robot/grupo_1_ws/build/lidar
+gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp' has modification time 8712 s in the future
+[ 25%] [32mBuilding CXX object CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/src/lidar_teste.cpp.o[0m
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:[m[K In member function ‘[01m[Kvoid LidarListener::[01;32m[Ktopic_callback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr) const[m[K’:
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:17:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+   37 |                 [01;31m[Kif[m[K(var-0.0001 < angulo && angulo < var+0.0001){
+      |                 [01;31m[K^~[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:24:19:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   24 |             float [01;35m[Kdist[m[K = msg->ranges[i];
+      |                   [01;35m[K^~~~[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:34:23:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kangulo[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   34 |                 float [01;35m[Kangulo[m[K = msg->angle_min + (i * msg->angle_increment);
+      |                       [01;35m[K^~~~~~[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:36:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvar[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   36 |                 double [01;35m[Kvar[m[K = -1.5707
+      |                        [01;35m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/lidar_listener.dir/build.make:76: CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/lidar_listener.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 75%] [32m[1mLinking CXX executable lidar_teste[0m
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 75%] Built target lidar_teste
+gmake: *** [Makefile:146: all] Error 2

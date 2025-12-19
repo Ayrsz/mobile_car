@@ -1,0 +1,4 @@
+[console_scripts]
+driver_node = carrinho1.driver:main
+processor_node = carrinho1.processor:main
+publisher_node = carrinho1.simple_publisher:main

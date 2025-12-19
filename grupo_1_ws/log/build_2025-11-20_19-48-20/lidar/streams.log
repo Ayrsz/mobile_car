@@ -1,0 +1,60 @@
+[0.060s] Invoking command in '/home/robot/grupo_1_ws/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/build/lidar -- -j4 -l4
+[0.208s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.284s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.477s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.518s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.568s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.627s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.870s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.877s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.181s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.416s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.623s] -- Found tf2: 0.36.14 (/opt/ros/jazzy/share/tf2/cmake)
+[2.638s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[3.452s] -- Configuring done (3.3s)
+[3.554s] -- Generating done (0.1s)
+[3.585s] -- Build files have been written to: /home/robot/grupo_1_ws/build/lidar
+[3.783s] gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp' has modification time 9777 s in the future
+[3.846s] [ 25%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/src/lidar_teste.cpp.o[0m
+[3.858s] [ 50%] [32mBuilding CXX object CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o[0m
+[15.346s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:[m[K In member function ‘[01m[Kvoid LidarListener::[01;32m[Ktopic_callback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr) const[m[K’:
+[15.347s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:36:27:[m[K [01;35m[Kwarning: [m[Kcomparisons like ‘[01m[KX<=Y<=Z[m[K’ do not have their mathematical meaning [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+[15.348s]    36 |                 if([01;35m[K-0.005 < angulo[m[K < 0.005){
+[15.349s]       |                    [01;35m[K~~~~~~~^~~~~~~~[m[K
+[15.351s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[15.352s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[15.354s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[15.356s]                  from [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:1[m[K:
+[15.358s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:53:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[15.360s]    37 |                     RCLCPP_INFO(this->get_logger(), [01;35m[K"0 dist: %d\n0 angle: %d"[m[K, [32m[Kdist[m[K, angulo)
+[15.361s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~[m[K
+[15.362s]       |                                                                                [32m[K|[m[K
+[15.363s]       |                                                                                [32m[Kdouble[m[K
+[15.364s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[15.365s]    37 |                     RCLCPP_INFO(this->get_logger(), "0 dist: [01;36m[K%d[m[K\n0 angle: %d", dist, angulo)
+[15.366s]       |                                                              [01;36m[K~^[m[K
+[15.368s]       |                                                               [01;36m[K|[m[K
+[15.370s]       |                                                               [01;36m[Kint[m[K
+[15.371s]       |                                                              [32m[K%f[m[K
+[15.372s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:53:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[15.373s]    37 |                     RCLCPP_INFO(this->get_logger(), [01;35m[K"0 dist: %d\n0 angle: %d"[m[K, dist, [32m[Kangulo[m[K)
+[15.374s]       |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K        [32m[K~~~~~~[m[K
+[15.376s]       |                                                                                      [32m[K|[m[K
+[15.378s]       |                                                                                      [32m[Kdouble[m[K
+[15.378s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:76:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[15.381s]    37 |                     RCLCPP_INFO(this->get_logger(), "0 dist: %d\n0 angle: [01;36m[K%d[m[K", dist, angulo)
+[15.381s]       |                                                                           [01;36m[K~^[m[K
+[15.382s]       |                                                                            [01;36m[K|[m[K
+[15.384s]       |                                                                            [01;36m[Kint[m[K
+[15.385s]       |                                                                           [32m[K%f[m[K
+[15.385s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:38:17:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[15.386s]    38 |                 [01;31m[K}[m[K
+[15.387s]       |                 [01;31m[K^[m[K
+[24.547s] gmake[2]: *** [CMakeFiles/lidar_listener.dir/build.make:76: CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o] Error 1
+[24.548s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/lidar_listener.dir/all] Error 2
+[24.549s] gmake[1]: *** Waiting for unfinished jobs....
+[26.717s] [ 75%] [32m[1mLinking CXX executable lidar_teste[0m
+[28.363s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[28.416s] [ 75%] Built target lidar_teste
+[28.422s] gmake: *** [Makefile:146: all] Error 2
+[28.432s] Invoked command in '/home/robot/grupo_1_ws/build/lidar' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/build/lidar -- -j4 -l4

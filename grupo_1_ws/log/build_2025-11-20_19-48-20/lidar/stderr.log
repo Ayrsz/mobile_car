@@ -1,0 +1,39 @@
+gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp' has modification time 9777 s in the future
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:[m[K In member function ‘[01m[Kvoid LidarListener::[01;32m[Ktopic_callback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr) const[m[K’:
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:36:27:[m[K [01;35m[Kwarning: [m[Kcomparisons like ‘[01m[KX<=Y<=Z[m[K’ do not have their mathematical meaning [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+   36 |                 if([01;35m[K-0.005 < angulo[m[K < 0.005){
+      |                    [01;35m[K~~~~~~~^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:1[m[K:
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:53:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   37 |                     RCLCPP_INFO(this->get_logger(), [01;35m[K"0 dist: %d\n0 angle: %d"[m[K, [32m[Kdist[m[K, angulo)
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~[m[K
+      |                                                                                [32m[K|[m[K
+      |                                                                                [32m[Kdouble[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   37 |                     RCLCPP_INFO(this->get_logger(), "0 dist: [01;36m[K%d[m[K\n0 angle: %d", dist, angulo)
+      |                                                              [01;36m[K~^[m[K
+      |                                                               [01;36m[K|[m[K
+      |                                                               [01;36m[Kint[m[K
+      |                                                              [32m[K%f[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:53:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   37 |                     RCLCPP_INFO(this->get_logger(), [01;35m[K"0 dist: %d\n0 angle: %d"[m[K, dist, [32m[Kangulo[m[K)
+      |                                                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K        [32m[K~~~~~~[m[K
+      |                                                                                      [32m[K|[m[K
+      |                                                                                      [32m[Kdouble[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:37:76:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   37 |                     RCLCPP_INFO(this->get_logger(), "0 dist: %d\n0 angle: [01;36m[K%d[m[K", dist, angulo)
+      |                                                                           [01;36m[K~^[m[K
+      |                                                                            [01;36m[K|[m[K
+      |                                                                            [01;36m[Kint[m[K
+      |                                                                           [32m[K%f[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:38:17:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   38 |                 [01;31m[K}[m[K
+      |                 [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/lidar_listener.dir/build.make:76: CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/lidar_listener.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake: *** [Makefile:146: all] Error 2

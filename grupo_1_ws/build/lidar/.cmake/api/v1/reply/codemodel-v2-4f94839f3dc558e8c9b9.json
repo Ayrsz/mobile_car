@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b40ff2114f5bfe126700.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "lidar",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_csv_saver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_csv_saver-f6432ee40b1e16ddd397.json",
+					"name" : "lidar_csv_saver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_listener::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_listener-e4477f000e4f02ae45cf.json",
+					"name" : "lidar_listener",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_teste::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_teste-ae4a16b901479260dfb9.json",
+					"name" : "lidar_teste",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_uninstall-226ce9a53235458da15d.json",
+					"name" : "lidar_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7c5dd94fa083942a6a39.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot/grupo_1_ws/build/lidar",
+		"source" : "/home/robot/grupo_1_ws/src/lidar"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

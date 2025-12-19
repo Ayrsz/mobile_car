@@ -1,0 +1,9 @@
+source;share/carrinho1/hook/pythonpath.ps1
+source;share/carrinho1/hook/pythonpath.dsv
+source;share/carrinho1/hook/pythonpath.sh
+source;share/carrinho1/hook/ament_prefix_path.ps1
+source;share/carrinho1/hook/ament_prefix_path.dsv
+source;share/carrinho1/hook/ament_prefix_path.sh
+source;../../build/carrinho1/share/carrinho1/hook/pythonpath_develop.ps1
+source;../../build/carrinho1/share/carrinho1/hook/pythonpath_develop.dsv
+source;../../build/carrinho1/share/carrinho1/hook/pythonpath_develop.sh

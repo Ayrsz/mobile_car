@@ -1,0 +1,63 @@
+[0.052s] Invoking command in '/home/robot/grupo_1_ws/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/install/lidar
+[0.359s] -- The C compiler identification is GNU 13.3.0
+[0.649s] -- The CXX compiler identification is GNU 13.3.0
+[0.738s] -- Detecting C compiler ABI info
+[1.217s] -- Detecting C compiler ABI info - done
+[1.254s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.255s] -- Detecting C compile features
+[1.256s] -- Detecting C compile features - done
+[1.303s] -- Detecting CXX compiler ABI info
+[1.824s] -- Detecting CXX compiler ABI info - done
+[1.863s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.864s] -- Detecting CXX compile features
+[1.866s] -- Detecting CXX compile features - done
+[1.893s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.644s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.307s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[3.654s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.756s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.867s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.988s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.434s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.460s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.966s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[5.071s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[5.168s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.541s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[5.800s] -- Found tf2: 0.36.14 (/opt/ros/jazzy/share/tf2/cmake)
+[5.834s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[6.940s] -- Configuring done (6.8s)
+[7.068s] -- Generating done (0.1s)
+[7.104s] -- Build files have been written to: /home/robot/grupo_1_ws/build/lidar
+[7.151s] Invoked command in '/home/robot/grupo_1_ws/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/install/lidar
+[7.158s] Invoking command in '/home/robot/grupo_1_ws/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/build/lidar -- -j4 -l4
+[7.302s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[8.326s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[8.502s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[8.542s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[8.591s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.647s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.883s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[8.890s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[9.178s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.407s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[9.603s] -- Found tf2: 0.36.14 (/opt/ros/jazzy/share/tf2/cmake)
+[9.617s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[10.413s] -- Configuring done (3.1s)
+[10.535s] -- Generating done (0.1s)
+[10.575s] -- Build files have been written to: /home/robot/grupo_1_ws/build/lidar
+[10.675s] gmake[2]: Warning: File 'CMakeFiles/lidar_csv_saver.dir/flags.make' has modification time 1308 s in the future
+[10.767s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[10.794s] gmake[2]: Warning: File 'CMakeFiles/lidar_csv_saver.dir/flags.make' has modification time 1308 s in the future
+[10.804s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[10.838s] gmake[2]: Warning: File 'lidar_teste' has modification time 1332 s in the future
+[10.850s] [ 33%] Built target lidar_csv_saver
+[10.859s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[10.888s] [ 50%] [32m[1mLinking CXX executable lidar_listener[0m
+[10.905s] [ 83%] Built target lidar_teste
+[12.650s] [100%] Built target lidar_listener
+[12.705s] Invoked command in '/home/robot/grupo_1_ws/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/build/lidar -- -j4 -l4
+[12.756s] Invoking command in '/home/robot/grupo_1_ws/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot/grupo_1_ws/build/lidar
+[12.798s] -- Install configuration: ""
+[12.800s] -- Installing: /home/robot/grupo_1_ws/install/lidar/share/lidar/package.dsv
+[12.809s] Invoked command in '/home/robot/grupo_1_ws/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot/grupo_1_ws/build/lidar

@@ -1,0 +1,18 @@
+[0.062s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4
+[0.120s] gmake: Warning: File 'Makefile' has modification time 7734 s in the future
+[0.253s] gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 7734 s in the future
+[0.280s] gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 7734 s in the future
+[0.281s] gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 7041 s in the future
+[0.335s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.353s] gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 7734 s in the future
+[0.369s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.373s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.391s] gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 7041 s in the future
+[0.411s] [ 50%] Built target lidar_listener
+[0.446s] [ 75%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/lidar_teste.cpp.o[0m
+[0.479s] [01m[Kcc1plus:[m[K [01;31m[Kfatal error: [m[K/home/robot/grupo_1_ws/src/lidar/lidar_teste.cpp: No such file or directory
+[0.479s] compilation terminated.
+[0.481s] gmake[2]: *** [CMakeFiles/lidar_teste.dir/build.make:76: CMakeFiles/lidar_teste.dir/lidar_teste.cpp.o] Error 1
+[0.482s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/lidar_teste.dir/all] Error 2
+[0.483s] gmake: *** [Makefile:146: all] Error 2
+[0.491s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4

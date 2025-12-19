@@ -1,0 +1,16 @@
+gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp' has modification time 8773 s in the future
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:[m[K In member function ‘[01m[Kvoid LidarListener::[01;32m[Ktopic_callback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr) const[m[K’:
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:36:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kvar[m[K’ was not declared in this scope
+   36 |                 [01;31m[Kvar[m[K = -1.5707
+      |                 [01;31m[K^~~[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:24:19:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   24 |             float [01;35m[Kdist[m[K = msg->ranges[i];
+      |                   [01;35m[K^~~~[m[K
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:34:23:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kangulo[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   34 |                 float [01;35m[Kangulo[m[K = msg->angle_min + (i * msg->angle_increment);
+      |                       [01;35m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/lidar_listener.dir/build.make:76: CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/lidar_listener.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake: *** [Makefile:146: all] Error 2

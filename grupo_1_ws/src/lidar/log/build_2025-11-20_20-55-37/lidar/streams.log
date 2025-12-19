@@ -1,0 +1,18 @@
+[0.051s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/src/lidar/install/lidar
+[0.111s] -- Configuring done (0.0s)
+[0.118s] [31mCMake Error at CMakeLists.txt:8 (add_executable):
+[0.118s]   Cannot find source file:
+[0.119s] 
+[0.119s]     lidar_teste.cpp
+[0.120s] 
+[0.120s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+[0.121s]   .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+[0.121s]   .f95 .f03 .hip .ispc
+[0.122s] 
+[0.122s] [0m
+[0.123s] [31mCMake Error at CMakeLists.txt:8 (add_executable):
+[0.123s]   No SOURCES given to target: lidar_teste
+[0.123s] 
+[0.124s] [0m
+[0.125s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[0.127s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/src/lidar/install/lidar

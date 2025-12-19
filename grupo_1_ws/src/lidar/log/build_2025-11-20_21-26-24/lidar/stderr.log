@@ -1,0 +1,4 @@
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:[m[K In member function ‘[01m[Kvoid LidarListener::[01;32m[Ktopic_callback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr) const[m[K’:
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:54:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfront_dist[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   54 |         float [01;35m[Kfront_dist[m[K = msg->ranges[mid_index];
+      |               [01;35m[K^~~~~~~~~~[m[K

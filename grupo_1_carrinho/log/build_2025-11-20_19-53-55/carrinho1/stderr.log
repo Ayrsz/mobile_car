@@ -1,0 +1,5 @@
+  File "/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1/processor.py", line 27
+    end_angle = msg.angle_max 0°
+                               ^
+SyntaxError: invalid character '°' (U+00B0)
+

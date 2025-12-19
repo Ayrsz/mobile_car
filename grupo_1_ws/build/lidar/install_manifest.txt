@@ -1,0 +1,1 @@
+/home/robot/grupo_1_ws/install/lidar/share/lidar/package.dsv

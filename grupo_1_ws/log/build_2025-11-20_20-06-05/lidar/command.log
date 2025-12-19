@@ -1,0 +1,2 @@
+Invoking command in '/home/robot/grupo_1_ws/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/build/lidar -- -j4 -l4
+Invoked command in '/home/robot/grupo_1_ws/build/lidar' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/build/lidar -- -j4 -l4

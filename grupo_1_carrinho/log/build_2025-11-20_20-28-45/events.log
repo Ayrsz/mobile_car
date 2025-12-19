@@ -1,0 +1,225 @@
+[0.000000] (-) TimerEvent: {}
+[0.002163] (carrinho1) JobQueued: {'identifier': 'carrinho1', 'dependencies': OrderedDict()}
+[0.004065] (carrinho1) JobStarted: {'identifier': 'carrinho1'}
+[0.098184] (-) TimerEvent: {}
+[0.199559] (-) TimerEvent: {}
+[0.300759] (-) TimerEvent: {}
+[0.402245] (-) TimerEvent: {}
+[0.503551] (-) TimerEvent: {}
+[0.604788] (-) TimerEvent: {}
+[0.706363] (-) TimerEvent: {}
+[0.807673] (-) TimerEvent: {}
+[0.908933] (-) TimerEvent: {}
+[1.010385] (-) TimerEvent: {}
+[1.111649] (-) TimerEvent: {}
+[1.212835] (-) TimerEvent: {}
+[1.314069] (-) TimerEvent: {}
+[1.415324] (-) TimerEvent: {}
+[1.516580] (-) TimerEvent: {}
+[1.617873] (-) TimerEvent: {}
+[1.719138] (-) TimerEvent: {}
+[1.820365] (-) TimerEvent: {}
+[1.921623] (-) TimerEvent: {}
+[2.022897] (-) TimerEvent: {}
+[2.124550] (-) TimerEvent: {}
+[2.225682] (-) TimerEvent: {}
+[2.326884] (-) TimerEvent: {}
+[2.428205] (-) TimerEvent: {}
+[2.529834] (-) TimerEvent: {}
+[2.631199] (-) TimerEvent: {}
+[2.733171] (-) TimerEvent: {}
+[2.834862] (-) TimerEvent: {}
+[2.936839] (-) TimerEvent: {}
+[3.039668] (-) TimerEvent: {}
+[3.140953] (-) TimerEvent: {}
+[3.242232] (-) TimerEvent: {}
+[3.343625] (-) TimerEvent: {}
+[3.444841] (-) TimerEvent: {}
+[3.546217] (-) TimerEvent: {}
+[3.647663] (-) TimerEvent: {}
+[3.748858] (-) TimerEvent: {}
+[3.850179] (-) TimerEvent: {}
+[3.951526] (-) TimerEvent: {}
+[4.052679] (-) TimerEvent: {}
+[4.153924] (-) TimerEvent: {}
+[4.255182] (-) TimerEvent: {}
+[4.356609] (-) TimerEvent: {}
+[4.457951] (-) TimerEvent: {}
+[4.559228] (-) TimerEvent: {}
+[4.660663] (-) TimerEvent: {}
+[4.762767] (-) TimerEvent: {}
+[4.863974] (-) TimerEvent: {}
+[4.965264] (-) TimerEvent: {}
+[5.066601] (-) TimerEvent: {}
+[5.167776] (-) TimerEvent: {}
+[5.269028] (-) TimerEvent: {}
+[5.370312] (-) TimerEvent: {}
+[5.471612] (-) TimerEvent: {}
+[5.572845] (-) TimerEvent: {}
+[5.674244] (-) TimerEvent: {}
+[5.775565] (-) TimerEvent: {}
+[5.876810] (-) TimerEvent: {}
+[5.978199] (-) TimerEvent: {}
+[6.079528] (-) TimerEvent: {}
+[6.180628] (-) TimerEvent: {}
+[6.281842] (-) TimerEvent: {}
+[6.383045] (-) TimerEvent: {}
+[6.484271] (-) TimerEvent: {}
+[6.585656] (-) TimerEvent: {}
+[6.686823] (-) TimerEvent: {}
+[6.788109] (-) TimerEvent: {}
+[6.889318] (-) TimerEvent: {}
+[6.990658] (-) TimerEvent: {}
+[7.091862] (-) TimerEvent: {}
+[7.193121] (-) TimerEvent: {}
+[7.295377] (-) TimerEvent: {}
+[7.396808] (-) TimerEvent: {}
+[7.498282] (-) TimerEvent: {}
+[7.599970] (-) TimerEvent: {}
+[7.701295] (-) TimerEvent: {}
+[7.802671] (-) TimerEvent: {}
+[7.903832] (-) TimerEvent: {}
+[8.005373] (-) TimerEvent: {}
+[8.106629] (-) TimerEvent: {}
+[8.207917] (-) TimerEvent: {}
+[8.309379] (-) TimerEvent: {}
+[8.410732] (-) TimerEvent: {}
+[8.511972] (-) TimerEvent: {}
+[8.613250] (-) TimerEvent: {}
+[8.714657] (-) TimerEvent: {}
+[8.815837] (-) TimerEvent: {}
+[8.917054] (-) TimerEvent: {}
+[9.018292] (-) TimerEvent: {}
+[9.119624] (-) TimerEvent: {}
+[9.224116] (-) TimerEvent: {}
+[9.325516] (-) TimerEvent: {}
+[9.426855] (-) TimerEvent: {}
+[9.528127] (-) TimerEvent: {}
+[9.629369] (-) TimerEvent: {}
+[9.730636] (-) TimerEvent: {}
+[9.831872] (-) TimerEvent: {}
+[9.933979] (-) TimerEvent: {}
+[10.036329] (-) TimerEvent: {}
+[10.137663] (-) TimerEvent: {}
+[10.238887] (-) TimerEvent: {}
+[10.340133] (-) TimerEvent: {}
+[10.441648] (-) TimerEvent: {}
+[10.543304] (-) TimerEvent: {}
+[10.645127] (-) TimerEvent: {}
+[10.747676] (-) TimerEvent: {}
+[10.774184] (carrinho1) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/robot/Documents/grupo_1_carrinho/build/carrinho1/build', '--no-deps', 'symlink_data'], 'cwd': '/home/robot/Documents/grupo_1_carrinho/build/carrinho1', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'robot', 'SSH_CLIENT': '192.168.1.106 51928 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/robot/.vscode-server/cli/servers/Stable-f1a4fb101478ce6ec82fe9627c43efbf9e98c813/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/robot/.vscode-server/cli/servers/Stable-f1a4fb101478ce6ec82fe9627c43efbf9e98c813/server/bin/helpers/browser.sh', 'HOME': '/home/robot', 'TERM_PROGRAM_VERSION': '1.95.3', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-6104b62a-3793-4f46-b512-75a0d33d29e3.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/robot/.vscode-server/cli/servers/Stable-f1a4fb101478ce6ec82fe9627c43efbf9e98c813/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/robot/.vscode-server/cli/servers/Stable-f1a4fb101478ce6ec82fe9627c43efbf9e98c813/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/robot/Documents/grupo_1_carrinho/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'robot', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '16', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/robot/.vscode-server/cli/servers/Stable-f1a4fb101478ce6ec82fe9627c43efbf9e98c813/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-44f666bf3e.sock', 'TERM_PROGRAM': 'vscode', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/robot/Documents/grupo_1_carrinho/install/carrinho1:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/robot/Documents/grupo_1_carrinho/build/carrinho1', 'SSH_CONNECTION': '192.168.1.106 51928 192.168.1.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/robot/Documents/grupo_1_carrinho/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages:/home/robot/Documents/grupo_1_carrinho/build/carrinho1:/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[10.847754] (-) TimerEvent: {}
+[10.949154] (-) TimerEvent: {}
+[11.050615] (-) TimerEvent: {}
+[11.151818] (-) TimerEvent: {}
+[11.253121] (-) TimerEvent: {}
+[11.354537] (-) TimerEvent: {}
+[11.455785] (-) TimerEvent: {}
+[11.557049] (-) TimerEvent: {}
+[11.658346] (-) TimerEvent: {}
+[11.759626] (-) TimerEvent: {}
+[11.860803] (-) TimerEvent: {}
+[11.962043] (-) TimerEvent: {}
+[12.063585] (-) TimerEvent: {}
+[12.164756] (-) TimerEvent: {}
+[12.266001] (-) TimerEvent: {}
+[12.367254] (-) TimerEvent: {}
+[12.468559] (-) TimerEvent: {}
+[12.569741] (-) TimerEvent: {}
+[12.671072] (-) TimerEvent: {}
+[12.772297] (-) TimerEvent: {}
+[12.873597] (-) TimerEvent: {}
+[12.974773] (-) TimerEvent: {}
+[13.076119] (-) TimerEvent: {}
+[13.177326] (-) TimerEvent: {}
+[13.278637] (-) TimerEvent: {}
+[13.379857] (-) TimerEvent: {}
+[13.481070] (-) TimerEvent: {}
+[13.582325] (-) TimerEvent: {}
+[13.684592] (-) TimerEvent: {}
+[13.785771] (-) TimerEvent: {}
+[13.886969] (-) TimerEvent: {}
+[13.988259] (-) TimerEvent: {}
+[14.089542] (-) TimerEvent: {}
+[14.190779] (-) TimerEvent: {}
+[14.292849] (-) TimerEvent: {}
+[14.394254] (-) TimerEvent: {}
+[14.495573] (-) TimerEvent: {}
+[14.597805] (-) TimerEvent: {}
+[14.699102] (-) TimerEvent: {}
+[14.800603] (-) TimerEvent: {}
+[14.901776] (-) TimerEvent: {}
+[15.003114] (-) TimerEvent: {}
+[15.104517] (-) TimerEvent: {}
+[15.205798] (-) TimerEvent: {}
+[15.307102] (-) TimerEvent: {}
+[15.408180] (carrinho1) StdoutLine: {'line': b'running develop\n'}
+[15.410766] (-) TimerEvent: {}
+[15.511821] (-) TimerEvent: {}
+[15.613109] (-) TimerEvent: {}
+[15.714603] (-) TimerEvent: {}
+[15.815874] (-) TimerEvent: {}
+[15.917113] (-) TimerEvent: {}
+[16.018598] (-) TimerEvent: {}
+[16.120038] (-) TimerEvent: {}
+[16.221296] (-) TimerEvent: {}
+[16.322564] (-) TimerEvent: {}
+[16.423715] (-) TimerEvent: {}
+[16.524935] (-) TimerEvent: {}
+[16.626179] (-) TimerEvent: {}
+[16.727549] (-) TimerEvent: {}
+[16.828686] (-) TimerEvent: {}
+[16.929917] (-) TimerEvent: {}
+[17.031139] (-) TimerEvent: {}
+[17.132519] (-) TimerEvent: {}
+[17.233923] (-) TimerEvent: {}
+[17.336126] (-) TimerEvent: {}
+[17.437356] (-) TimerEvent: {}
+[17.538652] (-) TimerEvent: {}
+[17.639808] (-) TimerEvent: {}
+[17.741040] (-) TimerEvent: {}
+[17.842259] (-) TimerEvent: {}
+[17.943550] (-) TimerEvent: {}
+[18.044740] (-) TimerEvent: {}
+[18.145973] (-) TimerEvent: {}
+[18.247186] (-) TimerEvent: {}
+[18.348516] (-) TimerEvent: {}
+[18.449706] (-) TimerEvent: {}
+[18.551111] (-) TimerEvent: {}
+[18.653330] (-) TimerEvent: {}
+[18.665377] (carrinho1) StdoutLine: {'line': b'running egg_info\n'}
+[18.753656] (-) TimerEvent: {}
+[18.854834] (-) TimerEvent: {}
+[18.943779] (carrinho1) StdoutLine: {'line': b'writing carrinho1.egg-info/PKG-INFO\n'}
+[18.946835] (carrinho1) StdoutLine: {'line': b'writing dependency_links to carrinho1.egg-info/dependency_links.txt\n'}
+[18.950625] (carrinho1) StdoutLine: {'line': b'writing entry points to carrinho1.egg-info/entry_points.txt\n'}
+[18.953394] (carrinho1) StdoutLine: {'line': b'writing requirements to carrinho1.egg-info/requires.txt\n'}
+[18.955038] (-) TimerEvent: {}
+[18.956337] (carrinho1) StdoutLine: {'line': b'writing top-level names to carrinho1.egg-info/top_level.txt\n'}
+[19.055305] (-) TimerEvent: {}
+[19.156631] (-) TimerEvent: {}
+[19.257924] (-) TimerEvent: {}
+[19.359218] (-) TimerEvent: {}
+[19.460691] (-) TimerEvent: {}
+[19.561923] (-) TimerEvent: {}
+[19.582222] (carrinho1) StdoutLine: {'line': b"reading manifest file 'carrinho1.egg-info/SOURCES.txt'\n"}
+[19.593053] (carrinho1) StdoutLine: {'line': b"writing manifest file 'carrinho1.egg-info/SOURCES.txt'\n"}
+[19.662186] (-) TimerEvent: {}
+[19.764417] (-) TimerEvent: {}
+[19.865659] (-) TimerEvent: {}
+[19.879815] (carrinho1) StdoutLine: {'line': b'running build_ext\n'}
+[19.882928] (carrinho1) StdoutLine: {'line': b'Creating /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1.egg-link (link to .)\n'}
+[19.889090] (carrinho1) StdoutLine: {'line': b'Installing driver_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1\n'}
+[19.891665] (carrinho1) StdoutLine: {'line': b'Installing inverter script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1\n'}
+[19.895483] (carrinho1) StdoutLine: {'line': b'Installing processor_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1\n'}
+[19.897556] (carrinho1) StdoutLine: {'line': b'Installing publisher_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1\n'}
+[19.900157] (carrinho1) StdoutLine: {'line': b'\n'}
+[19.901542] (carrinho1) StdoutLine: {'line': b'Installed /home/robot/Documents/grupo_1_carrinho/build/carrinho1\n'}
+[19.903289] (carrinho1) StdoutLine: {'line': b'running symlink_data\n'}
+[19.966122] (-) TimerEvent: {}
+[20.068129] (-) TimerEvent: {}
+[20.170007] (-) TimerEvent: {}
+[20.214179] (carrinho1) CommandEnded: {'returncode': 0}
+[20.270258] (-) TimerEvent: {}
+[20.347345] (carrinho1) JobEnded: {'identifier': 'carrinho1', 'rc': 0}
+[20.354953] (-) EventReactorShutdown: {}

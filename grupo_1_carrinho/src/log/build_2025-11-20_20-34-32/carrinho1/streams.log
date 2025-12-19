@@ -1,0 +1,31 @@
+[3.845s] Invoking command in '/home/robot/Documents/grupo_1_carrinho/src/carrinho1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/install.log --single-version-externally-managed install_data
+[5.072s] running egg_info
+[5.163s] writing ../build/carrinho1/carrinho1.egg-info/PKG-INFO
+[5.164s] writing dependency_links to ../build/carrinho1/carrinho1.egg-info/dependency_links.txt
+[5.166s] writing requirements to ../build/carrinho1/carrinho1.egg-info/requires.txt
+[5.168s] writing top-level names to ../build/carrinho1/carrinho1.egg-info/top_level.txt
+[5.352s] reading manifest file '../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+[5.353s] adding license file 'LICENSE'
+[5.356s] writing manifest file '../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+[5.357s] running build
+[5.358s] running build_py
+[5.358s] copying carrinho1/encoder_tester.py -> /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1
+[5.360s] copying carrinho1/driver.py -> /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1
+[5.361s] running install
+[5.384s] running install_lib
+[5.473s] copying /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1/encoder_tester.py -> /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1
+[5.475s] copying /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1/driver.py -> /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1
+[5.477s] byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/encoder_tester.py to encoder_tester.cpython-312.pyc
+[5.482s] byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/driver.py to driver.cpython-312.pyc
+[5.489s]   File "/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/driver.py", line 158
+[5.489s]     global GLOBAL_vel_alvo_dir = vel_linear_alvo + DISTANCIA_ENTRE_RODA/2*vel_angular_alvo
+[5.490s]                                ^
+[5.490s] SyntaxError: invalid syntax
+[5.490s] 
+[5.491s] running install_data
+[5.492s] running install_egg_info
+[5.587s] removing '/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info' (and everything under it)
+[5.588s] Copying ../build/carrinho1/carrinho1.egg-info to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info
+[5.594s] running install_scripts
+[6.278s] writing list of installed files to '/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/install.log'
+[6.425s] Invoked command in '/home/robot/Documents/grupo_1_carrinho/src/carrinho1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/install.log --single-version-externally-managed install_data

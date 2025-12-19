@@ -1,0 +1,29 @@
+[0.058s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4
+[0.171s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.199s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.377s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.417s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.465s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.522s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.762s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.769s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.060s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.289s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.893s] -- Configuring done (2.7s)
+[2.918s] [31mCMake Error at CMakeLists.txt:24 (add_executable):
+[2.919s]   Cannot find source file:
+[2.919s] 
+[2.920s]     src/lidar_teste.cpp
+[2.920s] 
+[2.920s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+[2.921s]   .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+[2.921s]   .f95 .f03 .hip .ispc
+[2.922s] 
+[2.922s] [0m
+[2.928s] [31mCMake Error at CMakeLists.txt:24 (add_executable):
+[2.929s]   No SOURCES given to target: lidar_teste
+[2.929s] 
+[2.929s] [0m
+[2.930s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[2.959s] gmake: *** [Makefile:179: cmake_check_build_system] Error 1
+[2.967s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4

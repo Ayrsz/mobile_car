@@ -1,0 +1,29 @@
+running egg_info
+writing ../build/carrinho1/carrinho1.egg-info/PKG-INFO
+writing dependency_links to ../build/carrinho1/carrinho1.egg-info/dependency_links.txt
+writing requirements to ../build/carrinho1/carrinho1.egg-info/requires.txt
+writing top-level names to ../build/carrinho1/carrinho1.egg-info/top_level.txt
+reading manifest file '../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+running build
+running build_py
+copying carrinho1/encoder_tester.py -> /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1
+copying carrinho1/driver.py -> /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1
+running install
+running install_lib
+copying /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1/encoder_tester.py -> /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1
+copying /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1/driver.py -> /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1
+byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/encoder_tester.py to encoder_tester.cpython-312.pyc
+byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/driver.py to driver.cpython-312.pyc
+  File "/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/driver.py", line 158
+    global GLOBAL_vel_alvo_dir = vel_linear_alvo + DISTANCIA_ENTRE_RODA/2*vel_angular_alvo
+                               ^
+SyntaxError: invalid syntax
+
+running install_data
+running install_egg_info
+removing '/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../build/carrinho1/carrinho1.egg-info to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/install.log'

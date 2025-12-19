@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/carrinho1/carrinho1.egg-info/PKG-INFO
+writing dependency_links to ../../build/carrinho1/carrinho1.egg-info/dependency_links.txt
+writing entry points to ../../build/carrinho1/carrinho1.egg-info/entry_points.txt
+writing requirements to ../../build/carrinho1/carrinho1.egg-info/requires.txt
+writing top-level names to ../../build/carrinho1/carrinho1.egg-info/top_level.txt
+reading manifest file '../../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/carrinho1/carrinho1.egg-info to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info
+running install_scripts
+Installing driver_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+Installing inverter script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+Installing processor_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+Installing publisher_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+writing list of installed files to '/home/robot/Documents/grupo_1_carrinho/build/carrinho1/install.log'

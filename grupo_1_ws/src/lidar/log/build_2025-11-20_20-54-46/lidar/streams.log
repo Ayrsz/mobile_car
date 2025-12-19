@@ -1,0 +1,30 @@
+[0.049s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/src/lidar/install/lidar
+[0.347s] -- The C compiler identification is GNU 13.3.0
+[0.636s] -- The CXX compiler identification is GNU 13.3.0
+[0.728s] -- Detecting C compiler ABI info
+[1.206s] -- Detecting C compiler ABI info - done
+[1.242s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.243s] -- Detecting C compile features
+[1.244s] -- Detecting C compile features - done
+[1.292s] -- Detecting CXX compiler ABI info
+[1.815s] -- Detecting CXX compiler ABI info - done
+[1.851s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.852s] -- Detecting CXX compile features
+[1.854s] -- Detecting CXX compile features - done
+[1.884s] -- Configuring done (1.8s)
+[1.891s] [31mCMake Error at CMakeLists.txt:8 (add_executable):
+[1.892s]   Cannot find source file:
+[1.892s] 
+[1.893s]     lidar_teste.cpp
+[1.893s] 
+[1.894s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+[1.895s]   .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+[1.895s]   .f95 .f03 .hip .ispc
+[1.896s] 
+[1.896s] [0m
+[1.897s] [31mCMake Error at CMakeLists.txt:8 (add_executable):
+[1.898s]   No SOURCES given to target: lidar_test
+[1.898s] 
+[1.898s] [0m
+[1.899s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[1.905s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/src/lidar/install/lidar

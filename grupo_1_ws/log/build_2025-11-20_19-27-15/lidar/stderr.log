@@ -1,0 +1,4 @@
+gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/lidar_teste.cpp' has modification time 11037 s in the future
+gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp' has modification time 9892 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.

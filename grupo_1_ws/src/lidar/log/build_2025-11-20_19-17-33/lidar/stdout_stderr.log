@@ -1,0 +1,16 @@
+gmake: Warning: File 'Makefile' has modification time 7734 s in the future
+gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 7734 s in the future
+gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 7734 s in the future
+gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 7041 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 7734 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 7041 s in the future
+[ 50%] Built target lidar_listener
+[ 75%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/lidar_teste.cpp.o[0m
+[01m[Kcc1plus:[m[K [01;31m[Kfatal error: [m[K/home/robot/grupo_1_ws/src/lidar/lidar_teste.cpp: No such file or directory
+compilation terminated.
+gmake[2]: *** [CMakeFiles/lidar_teste.dir/build.make:76: CMakeFiles/lidar_teste.dir/lidar_teste.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/lidar_teste.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

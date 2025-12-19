@@ -1,0 +1,33 @@
+[4.848s] Invoking command in '/home/robot/Documents/grupo_1_carrinho/src/Carrinho1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/Carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/install.log --single-version-externally-managed install_data
+[6.091s] running egg_info
+[6.094s] creating ../build/Carrinho1/Carrinho1.egg-info
+[6.182s] writing ../build/Carrinho1/Carrinho1.egg-info/PKG-INFO
+[6.186s] writing dependency_links to ../build/Carrinho1/Carrinho1.egg-info/dependency_links.txt
+[6.186s] writing requirements to ../build/Carrinho1/Carrinho1.egg-info/requires.txt
+[6.187s] writing top-level names to ../build/Carrinho1/Carrinho1.egg-info/top_level.txt
+[6.187s] writing manifest file '../build/Carrinho1/Carrinho1.egg-info/SOURCES.txt'
+[6.381s] reading manifest file '../build/Carrinho1/Carrinho1.egg-info/SOURCES.txt'
+[6.383s] adding license file 'LICENSE'
+[6.385s] writing manifest file '../build/Carrinho1/Carrinho1.egg-info/SOURCES.txt'
+[6.388s] running build
+[6.388s] running build_py
+[6.389s] creating /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build
+[6.389s] creating /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib
+[6.393s] creating /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib/Carrinho1
+[6.394s] copying Carrinho1/__init__.py -> /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib/Carrinho1
+[6.394s] running install
+[6.414s] running install_lib
+[6.507s] creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1
+[6.507s] copying /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib/Carrinho1/__init__.py -> /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1
+[6.509s] byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1/__init__.py to __init__.cpython-312.pyc
+[6.511s] running install_data
+[6.513s] creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index
+[6.514s] creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index/resource_index
+[6.514s] creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index/resource_index/packages
+[6.515s] copying resource/Carrinho1 -> /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index/resource_index/packages
+[6.517s] copying package.xml -> /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/Carrinho1
+[6.518s] running install_egg_info
+[6.612s] Copying ../build/Carrinho1/Carrinho1.egg-info to /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1-0.0.0-py3.12.egg-info
+[6.618s] running install_scripts
+[7.304s] writing list of installed files to '/home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/install.log'
+[7.447s] Invoked command in '/home/robot/Documents/grupo_1_carrinho/src/Carrinho1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/Carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/install.log --single-version-externally-managed install_data

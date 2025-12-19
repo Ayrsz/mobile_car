@@ -1,0 +1,109 @@
+[0.456s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.456s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff8cff7e60>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff8cff79b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff8cff79b0>>, mixin_verb=('build',))
+[0.627s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.628s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.628s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.628s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.628s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.629s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.629s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/robot/grupo_1_ws/src/lidar'
+[0.629s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.631s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.631s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.631s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.745s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'lidar'
+[0.745s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.746s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.815s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.815s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.819s] WARNING:colcon.colcon_core.prefix_path.colcon:The path '/home/robot/lidar/install' in the environment variable COLCON_PREFIX_PATH doesn't exist
+[0.820s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/robot/lidar/install/lidar_pkg' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.820s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/robot/lidar/install/lidar_pkg' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.824s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/robot/grupo_1_ws/src/lidar/install
+[0.827s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/robot/grupo_1_ws/install
+[0.837s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/jazzy
+[0.845s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.045s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_args' from command line to 'None'
+[1.045s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_target' from command line to 'None'
+[1.045s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.045s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_clean_cache' from command line to 'False'
+[1.045s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_clean_first' from command line to 'False'
+[1.045s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_force_configure' from command line to 'False'
+[1.046s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'ament_cmake_args' from command line to 'None'
+[1.046s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'catkin_cmake_args' from command line to 'None'
+[1.046s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.046s] DEBUG:colcon.colcon_core.verb:Building package 'lidar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/grupo_1_ws/src/lidar/build/lidar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/grupo_1_ws/src/lidar/install/lidar', 'merge_install': False, 'path': '/home/robot/grupo_1_ws/src/lidar', 'symlink_install': False, 'test_result_base': None}
+[1.047s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.050s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.051s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/grupo_1_ws/src/lidar' with build type 'ament_cmake'
+[1.051s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/grupo_1_ws/src/lidar'
+[1.059s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.060s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.060s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.112s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4
+[37.807s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4
+[37.856s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot/grupo_1_ws/src/lidar/build/lidar
+[37.957s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar)
+[37.958s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot/grupo_1_ws/src/lidar/build/lidar
+[37.967s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar' for CMake module files
+[37.972s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar' for CMake config files
+[37.973s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar', 'cmake_prefix_path')
+[37.974s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/hook/cmake_prefix_path.ps1'
+[37.977s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/hook/cmake_prefix_path.dsv'
+[37.980s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/hook/cmake_prefix_path.sh'
+[37.983s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/lib'
+[37.984s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/bin'
+[37.984s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/lib/pkgconfig/lidar.pc'
+[37.985s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/lib/python3.12/site-packages'
+[37.986s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/bin'
+[37.987s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.ps1'
+[37.990s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.dsv'
+[37.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.sh'
+[37.997s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.bash'
+[38.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.zsh'
+[38.003s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/grupo_1_ws/src/lidar/install/lidar/share/colcon-core/packages/lidar)
+[38.006s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar)
+[38.007s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar' for CMake module files
+[38.010s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar' for CMake config files
+[38.011s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar', 'cmake_prefix_path')
+[38.012s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/hook/cmake_prefix_path.ps1'
+[38.014s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/hook/cmake_prefix_path.dsv'
+[38.017s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/hook/cmake_prefix_path.sh'
+[38.019s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/lib'
+[38.020s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/bin'
+[38.020s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/lib/pkgconfig/lidar.pc'
+[38.021s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/lib/python3.12/site-packages'
+[38.022s] Level 1:colcon.colcon_core.environment:checking '/home/robot/grupo_1_ws/src/lidar/install/lidar/bin'
+[38.023s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.ps1'
+[38.025s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.dsv'
+[38.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.sh'
+[38.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.bash'
+[38.032s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.zsh'
+[38.035s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/grupo_1_ws/src/lidar/install/lidar/share/colcon-core/packages/lidar)
+[38.036s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[38.037s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[38.038s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[38.038s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[38.059s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[38.059s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[38.059s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[38.064s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[38.065s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[38.066s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/grupo_1_ws/src/lidar/install/local_setup.ps1'
+[38.069s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/grupo_1_ws/src/lidar/install/_local_setup_util_ps1.py'
+[38.074s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/grupo_1_ws/src/lidar/install/setup.ps1'
+[38.080s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/grupo_1_ws/src/lidar/install/local_setup.sh'
+[38.083s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/grupo_1_ws/src/lidar/install/_local_setup_util_sh.py'
+[38.085s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/grupo_1_ws/src/lidar/install/setup.sh'
+[38.089s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/grupo_1_ws/src/lidar/install/local_setup.bash'
+[38.093s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/grupo_1_ws/src/lidar/install/setup.bash'
+[38.097s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/grupo_1_ws/src/lidar/install/local_setup.zsh'
+[38.099s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/grupo_1_ws/src/lidar/install/setup.zsh'

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/robot/grupo_1_ws/build/lidar/lidar_teste" "/home/robot/grupo_1_ws/build/lidar/lidar_listener" "/home/robot/grupo_1_ws/build/lidar/lidar_csv_saver" "TARGETS" "lidar_teste" "lidar_listener" "lidar_csv_saver" "DESTINATION" "lib/lidar")

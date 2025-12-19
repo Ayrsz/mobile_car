@@ -1,0 +1,475 @@
+[0.000000] (-) TimerEvent: {}
+[0.000954] (lidar) JobQueued: {'identifier': 'lidar', 'dependencies': OrderedDict()}
+[0.001774] (lidar) JobStarted: {'identifier': 'lidar'}
+[0.045363] (lidar) JobProgress: {'identifier': 'lidar', 'progress': 'cmake'}
+[0.049134] (lidar) JobProgress: {'identifier': 'lidar', 'progress': 'build'}
+[0.051939] (lidar) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/grupo_1_ws/build/lidar', '--', '-j4', '-l4'], 'cwd': '/home/robot/grupo_1_ws/build/lidar', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'robot', 'SSH_CLIENT': '192.168.1.101 47272 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/robot', 'OLDPWD': '/home/robot', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/robot/grupo_1_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'robot', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '7', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/robot/grupo_1_ws/install/lidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/robot/grupo_1_ws/build/lidar', 'SSH_CONNECTION': '192.168.1.101 47272 192.168.1.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/robot/grupo_1_ws/install/lidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099233] (-) TimerEvent: {}
+[0.199983] (-) TimerEvent: {}
+[0.206230] (lidar) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.300162] (-) TimerEvent: {}
+[0.400936] (-) TimerEvent: {}
+[0.501592] (-) TimerEvent: {}
+[0.602193] (-) TimerEvent: {}
+[0.702879] (-) TimerEvent: {}
+[0.803536] (-) TimerEvent: {}
+[0.904197] (-) TimerEvent: {}
+[1.004881] (-) TimerEvent: {}
+[1.105546] (-) TimerEvent: {}
+[1.206281] (-) TimerEvent: {}
+[1.273267] (lidar) StdoutLine: {'line': b'-- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.306452] (-) TimerEvent: {}
+[1.407105] (-) TimerEvent: {}
+[1.466571] (lidar) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.507274] (-) TimerEvent: {}
+[1.507904] (lidar) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.559019] (lidar) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.607459] (-) TimerEvent: {}
+[1.618050] (lidar) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.707635] (-) TimerEvent: {}
+[1.808289] (-) TimerEvent: {}
+[1.865434] (lidar) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.871761] (lidar) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.908458] (-) TimerEvent: {}
+[2.009103] (-) TimerEvent: {}
+[2.109915] (-) TimerEvent: {}
+[2.180210] (lidar) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.210100] (-) TimerEvent: {}
+[2.310821] (-) TimerEvent: {}
+[2.411484] (-) TimerEvent: {}
+[2.418234] (lidar) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[2.511674] (-) TimerEvent: {}
+[2.612457] (-) TimerEvent: {}
+[2.621115] (lidar) StdoutLine: {'line': b'-- Found tf2: 0.36.14 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[2.635532] (lidar) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[2.712663] (-) TimerEvent: {}
+[2.813374] (-) TimerEvent: {}
+[2.914013] (-) TimerEvent: {}
+[3.014739] (-) TimerEvent: {}
+[3.115436] (-) TimerEvent: {}
+[3.216161] (-) TimerEvent: {}
+[3.316872] (-) TimerEvent: {}
+[3.417565] (-) TimerEvent: {}
+[3.452847] (lidar) StdoutLine: {'line': b'-- Configuring done (3.3s)\n'}
+[3.517738] (-) TimerEvent: {}
+[3.559639] (lidar) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[3.593373] (lidar) StdoutLine: {'line': b'-- Build files have been written to: /home/robot/grupo_1_ws/build/lidar\n'}
+[3.618014] (-) TimerEvent: {}
+[3.719269] (-) TimerEvent: {}
+[3.798467] (lidar) StderrLine: {'line': b"gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp' has modification time 8566 s in the future\n"}
+[3.819474] (-) TimerEvent: {}
+[3.850385] (lidar) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o\x1b[0m\n'}
+[3.860769] (lidar) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/lidar_teste.dir/src/lidar_teste.cpp.o\x1b[0m\n'}
+[3.919825] (-) TimerEvent: {}
+[4.022576] (-) TimerEvent: {}
+[4.125207] (-) TimerEvent: {}
+[4.226577] (-) TimerEvent: {}
+[4.327860] (-) TimerEvent: {}
+[4.430005] (-) TimerEvent: {}
+[4.532570] (-) TimerEvent: {}
+[4.635566] (-) TimerEvent: {}
+[4.736845] (-) TimerEvent: {}
+[4.838119] (-) TimerEvent: {}
+[4.939464] (-) TimerEvent: {}
+[5.040745] (-) TimerEvent: {}
+[5.142636] (-) TimerEvent: {}
+[5.243893] (-) TimerEvent: {}
+[5.346576] (-) TimerEvent: {}
+[5.448747] (-) TimerEvent: {}
+[5.550012] (-) TimerEvent: {}
+[5.652629] (-) TimerEvent: {}
+[5.753937] (-) TimerEvent: {}
+[5.855206] (-) TimerEvent: {}
+[5.958575] (-) TimerEvent: {}
+[6.059889] (-) TimerEvent: {}
+[6.161172] (-) TimerEvent: {}
+[6.262584] (-) TimerEvent: {}
+[6.363876] (-) TimerEvent: {}
+[6.465162] (-) TimerEvent: {}
+[6.566503] (-) TimerEvent: {}
+[6.667885] (-) TimerEvent: {}
+[6.769247] (-) TimerEvent: {}
+[6.870574] (-) TimerEvent: {}
+[6.971837] (-) TimerEvent: {}
+[7.073138] (-) TimerEvent: {}
+[7.174462] (-) TimerEvent: {}
+[7.275602] (-) TimerEvent: {}
+[7.376261] (-) TimerEvent: {}
+[7.477040] (-) TimerEvent: {}
+[7.577783] (-) TimerEvent: {}
+[7.678451] (-) TimerEvent: {}
+[7.779138] (-) TimerEvent: {}
+[7.879840] (-) TimerEvent: {}
+[7.980573] (-) TimerEvent: {}
+[8.081342] (-) TimerEvent: {}
+[8.182108] (-) TimerEvent: {}
+[8.282982] (-) TimerEvent: {}
+[8.384804] (-) TimerEvent: {}
+[8.486886] (-) TimerEvent: {}
+[8.587775] (-) TimerEvent: {}
+[8.688546] (-) TimerEvent: {}
+[8.789464] (-) TimerEvent: {}
+[8.890345] (-) TimerEvent: {}
+[8.991233] (-) TimerEvent: {}
+[9.092170] (-) TimerEvent: {}
+[9.193658] (-) TimerEvent: {}
+[9.294620] (-) TimerEvent: {}
+[9.395467] (-) TimerEvent: {}
+[9.497136] (-) TimerEvent: {}
+[9.598060] (-) TimerEvent: {}
+[9.699075] (-) TimerEvent: {}
+[9.799983] (-) TimerEvent: {}
+[9.901072] (-) TimerEvent: {}
+[10.002009] (-) TimerEvent: {}
+[10.102842] (-) TimerEvent: {}
+[10.204507] (-) TimerEvent: {}
+[10.305594] (-) TimerEvent: {}
+[10.406458] (-) TimerEvent: {}
+[10.507442] (-) TimerEvent: {}
+[10.608372] (-) TimerEvent: {}
+[10.709380] (-) TimerEvent: {}
+[10.810366] (-) TimerEvent: {}
+[10.911209] (-) TimerEvent: {}
+[11.012156] (-) TimerEvent: {}
+[11.113199] (-) TimerEvent: {}
+[11.214220] (-) TimerEvent: {}
+[11.315146] (-) TimerEvent: {}
+[11.416043] (-) TimerEvent: {}
+[11.516910] (-) TimerEvent: {}
+[11.617807] (-) TimerEvent: {}
+[11.718960] (-) TimerEvent: {}
+[11.820059] (-) TimerEvent: {}
+[11.921038] (-) TimerEvent: {}
+[12.022003] (-) TimerEvent: {}
+[12.122851] (-) TimerEvent: {}
+[12.223901] (-) TimerEvent: {}
+[12.324758] (-) TimerEvent: {}
+[12.426057] (-) TimerEvent: {}
+[12.527468] (-) TimerEvent: {}
+[12.628722] (-) TimerEvent: {}
+[12.729597] (-) TimerEvent: {}
+[12.830566] (-) TimerEvent: {}
+[12.931444] (-) TimerEvent: {}
+[13.032268] (-) TimerEvent: {}
+[13.133119] (-) TimerEvent: {}
+[13.234087] (-) TimerEvent: {}
+[13.335509] (-) TimerEvent: {}
+[13.436364] (-) TimerEvent: {}
+[13.537163] (-) TimerEvent: {}
+[13.638048] (-) TimerEvent: {}
+[13.738925] (-) TimerEvent: {}
+[13.840178] (-) TimerEvent: {}
+[13.941226] (-) TimerEvent: {}
+[14.042126] (-) TimerEvent: {}
+[14.143045] (-) TimerEvent: {}
+[14.243924] (-) TimerEvent: {}
+[14.344817] (-) TimerEvent: {}
+[14.445683] (-) TimerEvent: {}
+[14.546495] (-) TimerEvent: {}
+[14.647362] (-) TimerEvent: {}
+[14.748189] (-) TimerEvent: {}
+[14.849059] (-) TimerEvent: {}
+[14.950051] (-) TimerEvent: {}
+[15.051396] (-) TimerEvent: {}
+[15.152249] (-) TimerEvent: {}
+[15.253111] (-) TimerEvent: {}
+[15.354058] (-) TimerEvent: {}
+[15.455086] (-) TimerEvent: {}
+[15.556007] (-) TimerEvent: {}
+[15.657090] (-) TimerEvent: {}
+[15.758134] (-) TimerEvent: {}
+[15.859089] (-) TimerEvent: {}
+[15.960001] (-) TimerEvent: {}
+[16.060945] (-) TimerEvent: {}
+[16.162001] (-) TimerEvent: {}
+[16.262968] (-) TimerEvent: {}
+[16.364014] (-) TimerEvent: {}
+[16.464871] (-) TimerEvent: {}
+[16.565744] (-) TimerEvent: {}
+[16.666547] (-) TimerEvent: {}
+[16.767480] (-) TimerEvent: {}
+[16.868414] (-) TimerEvent: {}
+[16.969223] (-) TimerEvent: {}
+[17.070091] (-) TimerEvent: {}
+[17.170950] (-) TimerEvent: {}
+[17.271867] (-) TimerEvent: {}
+[17.372788] (-) TimerEvent: {}
+[17.473648] (-) TimerEvent: {}
+[17.574466] (-) TimerEvent: {}
+[17.675261] (-) TimerEvent: {}
+[17.776155] (-) TimerEvent: {}
+[17.877017] (-) TimerEvent: {}
+[17.977950] (-) TimerEvent: {}
+[18.078837] (-) TimerEvent: {}
+[18.179704] (-) TimerEvent: {}
+[18.280522] (-) TimerEvent: {}
+[18.381382] (-) TimerEvent: {}
+[18.482199] (-) TimerEvent: {}
+[18.583073] (-) TimerEvent: {}
+[18.683942] (-) TimerEvent: {}
+[18.784881] (-) TimerEvent: {}
+[18.885762] (-) TimerEvent: {}
+[18.986628] (-) TimerEvent: {}
+[19.087473] (-) TimerEvent: {}
+[19.188277] (-) TimerEvent: {}
+[19.289118] (-) TimerEvent: {}
+[19.391173] (-) TimerEvent: {}
+[19.492483] (-) TimerEvent: {}
+[19.593301] (-) TimerEvent: {}
+[19.694618] (-) TimerEvent: {}
+[19.795448] (-) TimerEvent: {}
+[19.896227] (-) TimerEvent: {}
+[19.997097] (-) TimerEvent: {}
+[20.098247] (-) TimerEvent: {}
+[20.199162] (-) TimerEvent: {}
+[20.300009] (-) TimerEvent: {}
+[20.400872] (-) TimerEvent: {}
+[20.501702] (-) TimerEvent: {}
+[20.602489] (-) TimerEvent: {}
+[20.703281] (-) TimerEvent: {}
+[20.804129] (-) TimerEvent: {}
+[20.905055] (-) TimerEvent: {}
+[21.006017] (-) TimerEvent: {}
+[21.106901] (-) TimerEvent: {}
+[21.207925] (-) TimerEvent: {}
+[21.308760] (-) TimerEvent: {}
+[21.409619] (-) TimerEvent: {}
+[21.510446] (-) TimerEvent: {}
+[21.611413] (-) TimerEvent: {}
+[21.712421] (-) TimerEvent: {}
+[21.813219] (-) TimerEvent: {}
+[21.914083] (-) TimerEvent: {}
+[22.014922] (-) TimerEvent: {}
+[22.115769] (-) TimerEvent: {}
+[22.216576] (-) TimerEvent: {}
+[22.317471] (-) TimerEvent: {}
+[22.418476] (-) TimerEvent: {}
+[22.519299] (-) TimerEvent: {}
+[22.620183] (-) TimerEvent: {}
+[22.721149] (-) TimerEvent: {}
+[22.822112] (-) TimerEvent: {}
+[22.923031] (-) TimerEvent: {}
+[23.025051] (-) TimerEvent: {}
+[23.125951] (-) TimerEvent: {}
+[23.226966] (-) TimerEvent: {}
+[23.328571] (-) TimerEvent: {}
+[23.429674] (-) TimerEvent: {}
+[23.530503] (-) TimerEvent: {}
+[23.631388] (-) TimerEvent: {}
+[23.732253] (-) TimerEvent: {}
+[23.833186] (-) TimerEvent: {}
+[23.934049] (-) TimerEvent: {}
+[24.034899] (-) TimerEvent: {}
+[24.135807] (-) TimerEvent: {}
+[24.236687] (-) TimerEvent: {}
+[24.337578] (-) TimerEvent: {}
+[24.438578] (-) TimerEvent: {}
+[24.539454] (-) TimerEvent: {}
+[24.640274] (-) TimerEvent: {}
+[24.741168] (-) TimerEvent: {}
+[24.842078] (-) TimerEvent: {}
+[24.942968] (-) TimerEvent: {}
+[25.043837] (-) TimerEvent: {}
+[25.144698] (-) TimerEvent: {}
+[25.245521] (-) TimerEvent: {}
+[25.346414] (-) TimerEvent: {}
+[25.447255] (-) TimerEvent: {}
+[25.548181] (-) TimerEvent: {}
+[25.649023] (-) TimerEvent: {}
+[25.749874] (-) TimerEvent: {}
+[25.850799] (-) TimerEvent: {}
+[25.951862] (-) TimerEvent: {}
+[26.052844] (-) TimerEvent: {}
+[26.153802] (-) TimerEvent: {}
+[26.254703] (-) TimerEvent: {}
+[26.355590] (-) TimerEvent: {}
+[26.456511] (-) TimerEvent: {}
+[26.557512] (-) TimerEvent: {}
+[26.658831] (-) TimerEvent: {}
+[26.760109] (-) TimerEvent: {}
+[26.861274] (-) TimerEvent: {}
+[26.962093] (-) TimerEvent: {}
+[27.062998] (-) TimerEvent: {}
+[27.164418] (-) TimerEvent: {}
+[27.265412] (-) TimerEvent: {}
+[27.366228] (-) TimerEvent: {}
+[27.467080] (-) TimerEvent: {}
+[27.568135] (-) TimerEvent: {}
+[27.669695] (-) TimerEvent: {}
+[27.770487] (-) TimerEvent: {}
+[27.871371] (-) TimerEvent: {}
+[27.972217] (-) TimerEvent: {}
+[28.073527] (-) TimerEvent: {}
+[28.175116] (-) TimerEvent: {}
+[28.276286] (-) TimerEvent: {}
+[28.377178] (-) TimerEvent: {}
+[28.478132] (-) TimerEvent: {}
+[28.579157] (-) TimerEvent: {}
+[28.680273] (-) TimerEvent: {}
+[28.781133] (-) TimerEvent: {}
+[28.881949] (-) TimerEvent: {}
+[28.982865] (-) TimerEvent: {}
+[29.083770] (-) TimerEvent: {}
+[29.184538] (-) TimerEvent: {}
+[29.285401] (-) TimerEvent: {}
+[29.386245] (-) TimerEvent: {}
+[29.487086] (-) TimerEvent: {}
+[29.588102] (-) TimerEvent: {}
+[29.681131] (lidar) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable lidar_teste\x1b[0m\n'}
+[29.688292] (-) TimerEvent: {}
+[29.789600] (-) TimerEvent: {}
+[29.891561] (-) TimerEvent: {}
+[29.992617] (-) TimerEvent: {}
+[30.093728] (-) TimerEvent: {}
+[30.195163] (-) TimerEvent: {}
+[30.296269] (-) TimerEvent: {}
+[30.397822] (-) TimerEvent: {}
+[30.499160] (-) TimerEvent: {}
+[30.600454] (-) TimerEvent: {}
+[30.701821] (-) TimerEvent: {}
+[30.802634] (-) TimerEvent: {}
+[30.903473] (-) TimerEvent: {}
+[31.004215] (-) TimerEvent: {}
+[31.105142] (-) TimerEvent: {}
+[31.152703] (lidar) StderrLine: {'line': b'gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[31.204276] (lidar) StdoutLine: {'line': b'[ 75%] Built target lidar_teste\n'}
+[31.205281] (-) TimerEvent: {}
+[31.306102] (-) TimerEvent: {}
+[31.406901] (-) TimerEvent: {}
+[31.507659] (-) TimerEvent: {}
+[31.608454] (-) TimerEvent: {}
+[31.709139] (-) TimerEvent: {}
+[31.809874] (-) TimerEvent: {}
+[31.910663] (-) TimerEvent: {}
+[32.011467] (-) TimerEvent: {}
+[32.112288] (-) TimerEvent: {}
+[32.213039] (-) TimerEvent: {}
+[32.313754] (-) TimerEvent: {}
+[32.414583] (-) TimerEvent: {}
+[32.515272] (-) TimerEvent: {}
+[32.616052] (-) TimerEvent: {}
+[32.716839] (-) TimerEvent: {}
+[32.817589] (-) TimerEvent: {}
+[32.918302] (-) TimerEvent: {}
+[33.019047] (-) TimerEvent: {}
+[33.119778] (-) TimerEvent: {}
+[33.220482] (-) TimerEvent: {}
+[33.321186] (-) TimerEvent: {}
+[33.421953] (-) TimerEvent: {}
+[33.522833] (-) TimerEvent: {}
+[33.623588] (-) TimerEvent: {}
+[33.724887] (-) TimerEvent: {}
+[33.825637] (-) TimerEvent: {}
+[33.926349] (-) TimerEvent: {}
+[34.027115] (-) TimerEvent: {}
+[34.127942] (-) TimerEvent: {}
+[34.228739] (-) TimerEvent: {}
+[34.329472] (-) TimerEvent: {}
+[34.430213] (-) TimerEvent: {}
+[34.530997] (-) TimerEvent: {}
+[34.631776] (-) TimerEvent: {}
+[34.732506] (-) TimerEvent: {}
+[34.833188] (-) TimerEvent: {}
+[34.933982] (-) TimerEvent: {}
+[35.034759] (-) TimerEvent: {}
+[35.135479] (-) TimerEvent: {}
+[35.236180] (-) TimerEvent: {}
+[35.336930] (-) TimerEvent: {}
+[35.437650] (-) TimerEvent: {}
+[35.538400] (-) TimerEvent: {}
+[35.639154] (-) TimerEvent: {}
+[35.739968] (-) TimerEvent: {}
+[35.840715] (-) TimerEvent: {}
+[35.941461] (-) TimerEvent: {}
+[36.042161] (-) TimerEvent: {}
+[36.142979] (-) TimerEvent: {}
+[36.243751] (-) TimerEvent: {}
+[36.344450] (-) TimerEvent: {}
+[36.445199] (-) TimerEvent: {}
+[36.545970] (-) TimerEvent: {}
+[36.646763] (-) TimerEvent: {}
+[36.747500] (-) TimerEvent: {}
+[36.848192] (-) TimerEvent: {}
+[36.948992] (-) TimerEvent: {}
+[37.049774] (-) TimerEvent: {}
+[37.150487] (-) TimerEvent: {}
+[37.251208] (-) TimerEvent: {}
+[37.351967] (-) TimerEvent: {}
+[37.452737] (-) TimerEvent: {}
+[37.553465] (-) TimerEvent: {}
+[37.654147] (-) TimerEvent: {}
+[37.755001] (-) TimerEvent: {}
+[37.855737] (-) TimerEvent: {}
+[37.956471] (-) TimerEvent: {}
+[38.057170] (-) TimerEvent: {}
+[38.157916] (-) TimerEvent: {}
+[38.258670] (-) TimerEvent: {}
+[38.359555] (-) TimerEvent: {}
+[38.460734] (-) TimerEvent: {}
+[38.561772] (-) TimerEvent: {}
+[38.662618] (-) TimerEvent: {}
+[38.763355] (-) TimerEvent: {}
+[38.864074] (-) TimerEvent: {}
+[38.964839] (-) TimerEvent: {}
+[39.065603] (-) TimerEvent: {}
+[39.166357] (-) TimerEvent: {}
+[39.267059] (-) TimerEvent: {}
+[39.367792] (-) TimerEvent: {}
+[39.468703] (-) TimerEvent: {}
+[39.569468] (-) TimerEvent: {}
+[39.670163] (-) TimerEvent: {}
+[39.770921] (-) TimerEvent: {}
+[39.871789] (-) TimerEvent: {}
+[39.973115] (-) TimerEvent: {}
+[40.074251] (-) TimerEvent: {}
+[40.175082] (-) TimerEvent: {}
+[40.276058] (-) TimerEvent: {}
+[40.376841] (-) TimerEvent: {}
+[40.477752] (-) TimerEvent: {}
+[40.483744] (lidar) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable lidar_listener\x1b[0m\n'}
+[40.578032] (-) TimerEvent: {}
+[40.679108] (-) TimerEvent: {}
+[40.780594] (-) TimerEvent: {}
+[40.881417] (-) TimerEvent: {}
+[40.982668] (-) TimerEvent: {}
+[41.083882] (-) TimerEvent: {}
+[41.184939] (-) TimerEvent: {}
+[41.286169] (-) TimerEvent: {}
+[41.387217] (-) TimerEvent: {}
+[41.488268] (-) TimerEvent: {}
+[41.589476] (-) TimerEvent: {}
+[41.690200] (-) TimerEvent: {}
+[41.791055] (-) TimerEvent: {}
+[41.891930] (-) TimerEvent: {}
+[41.992589] (-) TimerEvent: {}
+[42.093282] (-) TimerEvent: {}
+[42.111655] (lidar) StdoutLine: {'line': b'[100%] Built target lidar_listener\n'}
+[42.171539] (lidar) CommandEnded: {'returncode': 0}
+[42.174243] (lidar) JobProgress: {'identifier': 'lidar', 'progress': 'install'}
+[42.193467] (-) TimerEvent: {}
+[42.222136] (lidar) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/grupo_1_ws/build/lidar'], 'cwd': '/home/robot/grupo_1_ws/build/lidar', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'robot', 'SSH_CLIENT': '192.168.1.101 47272 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/robot', 'OLDPWD': '/home/robot', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/robot/grupo_1_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'robot', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '7', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/robot/grupo_1_ws/install/lidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/robot/grupo_1_ws/build/lidar', 'SSH_CONNECTION': '192.168.1.101 47272 192.168.1.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/robot/grupo_1_ws/install/lidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[42.267600] (lidar) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[42.269005] (lidar) StdoutLine: {'line': b'-- Installing: /home/robot/grupo_1_ws/install/lidar/lib/lidar/lidar_teste\n'}
+[42.284088] (lidar) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/robot/grupo_1_ws/install/lidar/lib/lidar/lidar_teste" to ""\n'}
+[42.285518] (lidar) StdoutLine: {'line': b'-- Installing: /home/robot/grupo_1_ws/install/lidar/lib/lidar/lidar_listener\n'}
+[42.293647] (-) TimerEvent: {}
+[42.332775] (lidar) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/robot/grupo_1_ws/install/lidar/lib/lidar/lidar_listener" to ""\n'}
+[42.334453] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/ament_index/resource_index/package_run_dependencies/lidar\n'}
+[42.336359] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/ament_index/resource_index/parent_prefix_path/lidar\n'}
+[42.338251] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/environment/ament_prefix_path.sh\n'}
+[42.338803] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/environment/ament_prefix_path.dsv\n'}
+[42.339211] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/environment/path.sh\n'}
+[42.340852] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/environment/path.dsv\n'}
+[42.341437] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/local_setup.bash\n'}
+[42.342046] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/local_setup.sh\n'}
+[42.342530] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/local_setup.zsh\n'}
+[42.343084] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/local_setup.dsv\n'}
+[42.343613] (lidar) StdoutLine: {'line': b'-- Installing: /home/robot/grupo_1_ws/install/lidar/share/lidar/package.dsv\n'}
+[42.344051] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/ament_index/resource_index/packages/lidar\n'}
+[42.344670] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/cmake/lidarConfig.cmake\n'}
+[42.345823] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/cmake/lidarConfig-version.cmake\n'}
+[42.347981] (lidar) StdoutLine: {'line': b'-- Up-to-date: /home/robot/grupo_1_ws/install/lidar/share/lidar/package.xml\n'}
+[42.349454] (lidar) CommandEnded: {'returncode': 0}
+[42.394181] (-) TimerEvent: {}
+[42.428520] (lidar) JobEnded: {'identifier': 'lidar', 'rc': 0}
+[42.431514] (-) EventReactorShutdown: {}

@@ -1,0 +1,12 @@
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/uninstall.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/lidar_uninstall.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/lidar_teste.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/lidar_listener.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/lidar_csv_saver.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/test.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/edit_cache.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/rebuild_cache.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/list_install_components.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/install.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/install/local.dir
+/home/robot/grupo_1_ws/src/lidar/build/CMakeFiles/install/strip.dir

@@ -1,0 +1,5 @@
+  File "/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/processor.py", line 28
+    self.publisher_.publish(msg.data = '0.1|0')
+                            ^^^^^^^^^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+

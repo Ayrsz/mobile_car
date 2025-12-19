@@ -1,0 +1,20 @@
+[3.972s] Invoking command in '/home/robot/Documents/grupo_1_carrinho/build/carrinho1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/robot/Documents/grupo_1_carrinho/build/carrinho1/build --no-deps symlink_data
+[5.523s] running develop
+[6.561s] running egg_info
+[6.649s] writing carrinho1.egg-info/PKG-INFO
+[6.650s] writing dependency_links to carrinho1.egg-info/dependency_links.txt
+[6.655s] writing entry points to carrinho1.egg-info/entry_points.txt
+[6.656s] writing requirements to carrinho1.egg-info/requires.txt
+[6.656s] writing top-level names to carrinho1.egg-info/top_level.txt
+[6.877s] reading manifest file 'carrinho1.egg-info/SOURCES.txt'
+[6.881s] writing manifest file 'carrinho1.egg-info/SOURCES.txt'
+[6.978s] running build_ext
+[6.978s] Creating /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1.egg-link (link to .)
+[6.981s] Installing driver_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[6.983s] Installing inverter script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[6.983s] Installing processor_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[6.984s] Installing publisher_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[6.986s] 
+[6.986s] Installed /home/robot/Documents/grupo_1_carrinho/build/carrinho1
+[6.987s] running symlink_data
+[7.151s] Invoked command in '/home/robot/Documents/grupo_1_carrinho/build/carrinho1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/robot/Documents/grupo_1_carrinho/build/carrinho1/build --no-deps symlink_data

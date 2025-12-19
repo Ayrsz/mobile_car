@@ -1,0 +1,31 @@
+running egg_info
+creating ../build/Carrinho1/Carrinho1.egg-info
+writing ../build/Carrinho1/Carrinho1.egg-info/PKG-INFO
+writing dependency_links to ../build/Carrinho1/Carrinho1.egg-info/dependency_links.txt
+writing requirements to ../build/Carrinho1/Carrinho1.egg-info/requires.txt
+writing top-level names to ../build/Carrinho1/Carrinho1.egg-info/top_level.txt
+writing manifest file '../build/Carrinho1/Carrinho1.egg-info/SOURCES.txt'
+reading manifest file '../build/Carrinho1/Carrinho1.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../build/Carrinho1/Carrinho1.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build
+creating /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib
+creating /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib/Carrinho1
+copying Carrinho1/__init__.py -> /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib/Carrinho1
+running install
+running install_lib
+creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1
+copying /home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/build/lib/Carrinho1/__init__.py -> /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1
+byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index
+creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index/resource_index
+creating /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index/resource_index/packages
+copying resource/Carrinho1 -> /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/ament_index/resource_index/packages
+copying package.xml -> /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/share/Carrinho1
+running install_egg_info
+Copying ../build/Carrinho1/Carrinho1.egg-info to /home/robot/Documents/grupo_1_carrinho/src/install/Carrinho1/lib/python3.12/site-packages/Carrinho1-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/robot/Documents/grupo_1_carrinho/src/build/Carrinho1/install.log'

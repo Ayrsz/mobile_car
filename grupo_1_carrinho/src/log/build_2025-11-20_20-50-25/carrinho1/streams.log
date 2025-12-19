@@ -1,0 +1,21 @@
+[3.915s] Invoking command in '/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build --no-deps symlink_data --force
+[5.543s] running develop
+[6.605s] running egg_info
+[6.696s] writing carrinho1.egg-info/PKG-INFO
+[6.697s] writing dependency_links to carrinho1.egg-info/dependency_links.txt
+[6.700s] writing entry points to carrinho1.egg-info/entry_points.txt
+[6.701s] writing requirements to carrinho1.egg-info/requires.txt
+[6.701s] writing top-level names to carrinho1.egg-info/top_level.txt
+[6.893s] reading manifest file 'carrinho1.egg-info/SOURCES.txt'
+[6.897s] writing manifest file 'carrinho1.egg-info/SOURCES.txt'
+[6.995s] running build_ext
+[6.995s] Creating /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1.egg-link (link to .)
+[6.998s] Installing driver_node script to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/carrinho1
+[6.999s] Installing processor_node script to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/carrinho1
+[7.000s] Installing publisher_node script to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/carrinho1
+[7.002s] 
+[7.002s] Installed /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1
+[7.002s] running symlink_data
+[7.003s] symbolically linking /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/resource/carrinho1 -> /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/share/ament_index/resource_index/packages
+[7.004s] symbolically linking /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/package.xml -> /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/share/carrinho1
+[7.165s] Invoked command in '/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build --no-deps symlink_data --force

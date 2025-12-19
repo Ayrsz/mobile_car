@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing carrinho1.egg-info/PKG-INFO
+writing dependency_links to carrinho1.egg-info/dependency_links.txt
+writing entry points to carrinho1.egg-info/entry_points.txt
+writing requirements to carrinho1.egg-info/requires.txt
+writing top-level names to carrinho1.egg-info/top_level.txt
+reading manifest file 'carrinho1.egg-info/SOURCES.txt'
+writing manifest file 'carrinho1.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1.egg-link (link to .)
+Installing driver_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+Installing inverter script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+Installing publisher_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+
+Installed /home/robot/Documents/grupo_1_carrinho/build/carrinho1
+running symlink_data
+symbolically linking /home/robot/Documents/grupo_1_carrinho/build/carrinho1/resource/carrinho1 -> /home/robot/Documents/grupo_1_carrinho/install/carrinho1/share/ament_index/resource_index/packages
+symbolically linking /home/robot/Documents/grupo_1_carrinho/build/carrinho1/package.xml -> /home/robot/Documents/grupo_1_carrinho/install/carrinho1/share/carrinho1

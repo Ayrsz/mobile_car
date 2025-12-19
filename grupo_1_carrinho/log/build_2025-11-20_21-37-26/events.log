@@ -1,0 +1,6 @@
+[0.000000] (-) TimerEvent: {}
+[0.000985] (carrinho1) JobQueued: {'identifier': 'carrinho1', 'dependencies': OrderedDict()}
+[0.001885] (carrinho1) JobStarted: {'identifier': 'carrinho1'}
+[0.099274] (-) TimerEvent: {}
+[0.173331] (carrinho1) JobEnded: {'identifier': 'carrinho1', 'rc': 0}
+[0.177595] (-) EventReactorShutdown: {}

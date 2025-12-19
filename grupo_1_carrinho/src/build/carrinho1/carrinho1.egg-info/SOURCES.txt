@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+carrinho1/__init__.py
+carrinho1/driver.py
+carrinho1/encoder_tester.py
+carrinho1/processor.py
+carrinho1/simple_publisher.py
+carrinho1.egg-info/PKG-INFO
+carrinho1.egg-info/SOURCES.txt
+carrinho1.egg-info/dependency_links.txt
+carrinho1.egg-info/entry_points.txt
+carrinho1.egg-info/requires.txt
+carrinho1.egg-info/top_level.txt
+carrinho1.egg-info/zip-safe
+resource/carrinho1

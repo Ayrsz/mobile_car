@@ -1,0 +1,10 @@
+[0.057s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/src/lidar/install/lidar
+[0.120s] -- Configuring done (0.0s)
+[0.133s] -- Generating done (0.0s)
+[0.138s] -- Build files have been written to: /home/robot/grupo_1_ws/src/lidar/build/lidar
+[0.145s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot/grupo_1_ws/src/lidar -DCMAKE_INSTALL_PREFIX=/home/robot/grupo_1_ws/src/lidar/install/lidar
+[0.151s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4
+[0.404s] [ 50%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/lidar_teste.cpp.o[0m
+[2.205s] [100%] [32m[1mLinking CXX executable lidar_teste[0m
+[2.579s] [100%] Built target lidar_teste
+[2.636s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4

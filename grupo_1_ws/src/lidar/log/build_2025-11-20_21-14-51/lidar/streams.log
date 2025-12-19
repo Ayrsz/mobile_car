@@ -1,0 +1,40 @@
+[0.055s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4
+[0.168s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.195s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.373s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.413s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.463s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.521s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.759s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.765s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.063s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.292s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.485s] -- Found tf2: 0.36.14 (/opt/ros/jazzy/share/tf2/cmake)
+[2.499s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[3.291s] -- Configuring done (3.1s)
+[3.380s] -- Generating done (0.0s)
+[3.404s] -- Build files have been written to: /home/robot/grupo_1_ws/src/lidar/build/lidar
+[3.620s] [ 50%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/lidar_teste.cpp.o[0m
+[23.191s] [100%] [32m[1mLinking CXX executable lidar_teste[0m
+[24.532s] [100%] Built target lidar_teste
+[24.589s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/lidar/build/lidar -- -j4 -l4
+[24.640s] Invoking command in '/home/robot/grupo_1_ws/src/lidar/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot/grupo_1_ws/src/lidar/build/lidar
+[24.679s] -- Install configuration: ""
+[24.680s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/lib/lidar/lidar_teste
+[24.691s] -- Set non-toolchain portion of runtime path of "/home/robot/grupo_1_ws/src/lidar/install/lidar/lib/lidar/lidar_teste" to ""
+[24.692s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/ament_index/resource_index/package_run_dependencies/lidar
+[24.694s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/ament_index/resource_index/parent_prefix_path/lidar
+[24.695s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/environment/ament_prefix_path.sh
+[24.697s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/environment/ament_prefix_path.dsv
+[24.698s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/environment/path.sh
+[24.699s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/environment/path.dsv
+[24.700s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/local_setup.bash
+[24.701s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/local_setup.sh
+[24.702s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/local_setup.zsh
+[24.704s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/local_setup.dsv
+[24.705s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.dsv
+[24.706s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/ament_index/resource_index/packages/lidar
+[24.708s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/cmake/lidarConfig.cmake
+[24.709s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/cmake/lidarConfig-version.cmake
+[24.710s] -- Installing: /home/robot/grupo_1_ws/src/lidar/install/lidar/share/lidar/package.xml
+[24.717s] Invoked command in '/home/robot/grupo_1_ws/src/lidar/build/lidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot/grupo_1_ws/src/lidar/build/lidar

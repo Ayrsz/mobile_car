@@ -1,0 +1,6 @@
+gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp' has modification time 9693 s in the future
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:[m[K In member function ‘[01m[Kvoid LidarListener::[01;32m[Ktopic_callback[m[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr) const[m[K’:
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_listener.cpp:36:27:[m[K [01;35m[Kwarning: [m[Kcomparisons like ‘[01m[KX<=Y<=Z[m[K’ do not have their mathematical meaning [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+   36 |                 if([01;35m[K-0.005 < angulo[m[K < 0.005){
+      |                    [01;35m[K~~~~~~~^~~~~~~~[m[K
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.

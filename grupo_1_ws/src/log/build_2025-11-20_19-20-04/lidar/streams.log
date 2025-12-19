@@ -1,0 +1,40 @@
+[0.053s] Invoking command in '/home/robot/grupo_1_ws/src/build/lidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/build/lidar -- -j4 -l4
+[0.192s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.221s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.400s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.442s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.490s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.547s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.785s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.792s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.088s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.318s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.515s] -- Found tf2: 0.36.14 (/opt/ros/jazzy/share/tf2/cmake)
+[2.530s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[3.335s] -- Configuring done (3.2s)
+[3.453s] -- Generating done (0.1s)
+[3.490s] -- Build files have been written to: /home/robot/grupo_1_ws/src/build/lidar
+[3.584s] gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 2002 s in the future
+[3.588s] gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 2002 s in the future
+[3.667s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[3.671s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[3.685s] gmake[2]: Warning: File 'CMakeFiles/lidar_teste.dir/flags.make' has modification time 2002 s in the future
+[3.687s] gmake[2]: Warning: File 'CMakeFiles/lidar_listener.dir/flags.make' has modification time 2002 s in the future
+[3.700s] gmake[2]: Warning: File '/home/robot/grupo_1_ws/src/lidar/src/lidar_csv_saver.cpp' has modification time 170 s in the future
+[3.752s] [ 16%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/src/lidar_teste.cpp.o[0m
+[3.759s] [ 33%] [32mBuilding CXX object CMakeFiles/lidar_listener.dir/src/lidar_listener.cpp.o[0m
+[3.785s] [ 50%] [32mBuilding CXX object CMakeFiles/lidar_csv_saver.dir/src/lidar_csv_saver.cpp.o[0m
+[17.568s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp:[m[K In member function ‘[01m[Kvoid YDLidarPublisher::[01;32m[KtimerCallback[m[K()[m[K’:
+[17.571s] [01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp:94:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[17.575s]    94 |         [01;31m[K}[m[K
+[17.576s]       |         [01;31m[K^[m[K
+[22.711s] gmake[2]: *** [CMakeFiles/lidar_teste.dir/build.make:76: CMakeFiles/lidar_teste.dir/src/lidar_teste.cpp.o] Error 1
+[22.714s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/lidar_teste.dir/all] Error 2
+[22.717s] gmake[1]: *** Waiting for unfinished jobs....
+[41.394s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[41.423s] [ 66%] [32m[1mLinking CXX executable lidar_csv_saver[0m
+[41.438s] [ 83%] Built target lidar_listener
+[43.012s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[43.059s] [ 83%] Built target lidar_csv_saver
+[43.064s] gmake: *** [Makefile:146: all] Error 2
+[43.073s] Invoked command in '/home/robot/grupo_1_ws/src/build/lidar' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot/grupo_1_ws/src/build/lidar -- -j4 -l4

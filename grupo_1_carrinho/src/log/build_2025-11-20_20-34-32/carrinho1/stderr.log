@@ -1,0 +1,5 @@
+  File "/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/driver.py", line 158
+    global GLOBAL_vel_alvo_dir = vel_linear_alvo + DISTANCIA_ENTRE_RODA/2*vel_angular_alvo
+                               ^
+SyntaxError: invalid syntax
+

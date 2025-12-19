@@ -1,0 +1,13 @@
+gmake[2]: Warning: File 'CMakeFiles/lidar_csv_saver.dir/flags.make' has modification time 1999 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: Warning: File 'lidar_listener' has modification time 603 s in the future
+gmake[2]: Warning: File 'CMakeFiles/lidar_csv_saver.dir/flags.make' has modification time 1999 s in the future
+gmake[2]: Warning: File 'lidar_teste' has modification time 2024 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[01m[K/home/robot/grupo_1_ws/src/lidar/src/lidar_teste.cpp:9:10:[m[K [01;31m[Kerror: [m[K#include expects "FILENAME" or <FILENAME>
+    9 | #include
+      |          [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/lidar_teste.dir/build.make:76: CMakeFiles/lidar_teste.dir/src/lidar_teste.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/lidar_teste.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

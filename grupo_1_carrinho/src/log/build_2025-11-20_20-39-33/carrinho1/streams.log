@@ -1,0 +1,29 @@
+[4.187s] Invoking command in '/home/robot/Documents/grupo_1_carrinho/src/carrinho1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/install.log --single-version-externally-managed install_data
+[5.602s] running egg_info
+[5.707s] writing ../build/carrinho1/carrinho1.egg-info/PKG-INFO
+[5.709s] writing dependency_links to ../build/carrinho1/carrinho1.egg-info/dependency_links.txt
+[5.713s] writing entry points to ../build/carrinho1/carrinho1.egg-info/entry_points.txt
+[5.714s] writing requirements to ../build/carrinho1/carrinho1.egg-info/requires.txt
+[5.715s] writing top-level names to ../build/carrinho1/carrinho1.egg-info/top_level.txt
+[5.928s] reading manifest file '../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+[5.930s] adding license file 'LICENSE'
+[5.933s] writing manifest file '../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+[5.935s] running build
+[5.935s] running build_py
+[5.938s] copying carrinho1/processor.py -> /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1
+[5.939s] running install
+[5.963s] running install_lib
+[6.067s] copying /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build/lib/carrinho1/processor.py -> /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1
+[6.071s] byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/driver.py to driver.cpython-312.pyc
+[6.078s] byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/processor.py to processor.cpython-312.pyc
+[6.081s] byte-compiling /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1/simple_publisher.py to simple_publisher.cpython-312.pyc
+[6.084s] running install_data
+[6.085s] running install_egg_info
+[6.195s] removing '/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info' (and everything under it)
+[6.197s] Copying ../build/carrinho1/carrinho1.egg-info to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info
+[6.206s] running install_scripts
+[7.003s] Installing driver_node script to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/carrinho1
+[7.004s] Installing processor_node script to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/carrinho1
+[7.008s] Installing publisher_node script to /home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/carrinho1
+[7.010s] writing list of installed files to '/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/install.log'
+[7.165s] Invoked command in '/home/robot/Documents/grupo_1_carrinho/src/carrinho1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/src/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/src/build/carrinho1/install.log --single-version-externally-managed install_data

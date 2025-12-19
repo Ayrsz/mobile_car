@@ -1,0 +1,25 @@
+[10.754s] Invoking command in '/home/robot/Documents/grupo_1_carrinho/src/carrinho1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/build/carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/build/carrinho1/install.log --single-version-externally-managed install_data
+[14.314s] running egg_info
+[14.587s] writing ../../build/carrinho1/carrinho1.egg-info/PKG-INFO
+[14.590s] writing dependency_links to ../../build/carrinho1/carrinho1.egg-info/dependency_links.txt
+[14.594s] writing entry points to ../../build/carrinho1/carrinho1.egg-info/entry_points.txt
+[14.597s] writing requirements to ../../build/carrinho1/carrinho1.egg-info/requires.txt
+[14.598s] writing top-level names to ../../build/carrinho1/carrinho1.egg-info/top_level.txt
+[15.164s] reading manifest file '../../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+[15.169s] adding license file 'LICENSE'
+[15.175s] writing manifest file '../../build/carrinho1/carrinho1.egg-info/SOURCES.txt'
+[15.177s] running build
+[15.178s] running build_py
+[15.185s] running install
+[15.255s] running install_lib
+[15.539s] running install_data
+[15.541s] running install_egg_info
+[15.827s] removing '/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info' (and everything under it)
+[15.836s] Copying ../../build/carrinho1/carrinho1.egg-info to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages/carrinho1-0.0.0-py3.12.egg-info
+[15.853s] running install_scripts
+[17.878s] Installing driver_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[17.880s] Installing inverter script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[17.883s] Installing processor_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[17.885s] Installing publisher_node script to /home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/carrinho1
+[17.889s] writing list of installed files to '/home/robot/Documents/grupo_1_carrinho/build/carrinho1/install.log'
+[18.161s] Invoked command in '/home/robot/Documents/grupo_1_carrinho/src/carrinho1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/Documents/grupo_1_carrinho/build/carrinho1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/Documents/grupo_1_carrinho/install/carrinho1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/carrinho1 build --build-base /home/robot/Documents/grupo_1_carrinho/build/carrinho1/build install --record /home/robot/Documents/grupo_1_carrinho/build/carrinho1/install.log --single-version-externally-managed install_data

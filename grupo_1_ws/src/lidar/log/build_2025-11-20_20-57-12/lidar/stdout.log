@@ -1,0 +1,6 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/robot/grupo_1_ws/src/lidar/build/lidar
+[ 50%] [32mBuilding CXX object CMakeFiles/lidar_teste.dir/lidar_teste.cpp.o[0m
+[100%] [32m[1mLinking CXX executable lidar_teste[0m
+[100%] Built target lidar_teste
